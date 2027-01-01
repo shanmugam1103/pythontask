@@ -1,0 +1,28 @@
+class Crop:
+    def __init__(self, crop, leaf, moisture, temp):
+        self.crop = crop
+        self.leaf = leaf
+        self.moisture = moisture
+        self.temp = temp
+
+    def check_disease(self):
+        if self.leaf == "yellow":
+            print("Disease: Nitrogen Deficiency")
+            print("Solution: Apply Urea Fertilizer")
+        elif self.leaf == "brown":
+            print("Disease: Fungus Attack")
+            print("Solution: Spray Neem Oil")
+        else:
+            print("Disease: No Disease, Leaf is Healthy")
+
+    def check_water(self):
+        need_water = self.moisture < 30
+        too_hot = self.temp > 35
+        print("Need Water:", need_water)
+        print("Too Hot:", too_hot)
+        if need_water and too_hot:
+            print("Alert: Water Immediately, Temperature is High")
+        elif need_water:
+            print("Alert: Water Today")
+        else:
+            print("Alert: Water is Enough, Do Not Water"
