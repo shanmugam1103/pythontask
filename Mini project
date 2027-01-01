@@ -1,0 +1,28 @@
+from vivasayi.crop import Crop
+from vivasayi.weather import check_rain
+
+print("=== VIVASAYI NANBAN ===")
+print("Smart Crop Doctor")
+
+crop = input("Crop name (paddy/tomato/banana): ")
+leaf = input("Leaf color (green/yellow/brown): ")
+moisture = int(input("Soil moisture % : "))
+temp = int(input("Temperature : "))
+
+print("\n--- RESULT ---")
+print("Crop:", crop)
+
+my_crop = Crop(crop, leaf, moisture, temp)
+my_crop.check_disease()
+my_crop.check_water()
+total_rain = check_rain()
+
+file = open("report.txt", "w")
+file.write("=== VIVASAYI NANBAN REPORT ===\n")
+file.write("Crop: " + crop + "\n")
+file.write("Leaf Color: " + leaf + "\n")
+file.write("Moisture: " + str(moisture) + " %\n")
+file.write("Temperature: " + str(temp) + "\n")
+file.write("Total Rain: " + str(total_rain) + " mm\n")
+file.close()
+print("\nReport Saved Successfully: report.txt")
