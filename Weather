@@ -1,0 +1,15 @@
+def check_rain():
+    print("\n--- 7 DAYS RAIN CHECK ---")
+    rain_list = [10, 20, 65, 80, 15, 5, 40]
+    day = 1
+    for rain in rain_list:
+        if rain > 50:
+            print("Day", day, "- Rain", rain, "mm - HEAVY RAIN ALERT")
+        elif rain > 20:
+            print("Day", day, "- Rain", rain, "mm - Medium Rain")
+        else:
+            print("Day", day, "- Rain", rain, "mm - Normal")
+        day = day + 1
+    total_rain = sum(rain_list)
+    print("Total Rain in 7 days:", total_rain, "mm")
+    return total_rain
