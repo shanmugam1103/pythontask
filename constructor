@@ -1,0 +1,63 @@
+'''
+class calc:
+    def add (a,b):
+        print(a+b)
+c1=calc
+c1.add (10,90)
+c1.add(10,20)
+c2=calc
+c2.add (29,292)
+class greet:
+    def type1():
+        print("hello...")
+    def type2 ():
+        print("wellcome...")
+g=greet
+g.type1()
+g.type2()
+
+try:
+    a=10
+    b=0
+    print(a/b)
+#except zeroDivision Error as z:
+except exception as e:
+    print(e)
+finally:
+    print("hello from finally")
+    #print(a)
+    a=100
+    assert a==10,"the number is not 10"
+    print(a)
+    raise fileno found error ("hi im file")
+        
+
+class greet:
+    def __init__(self):
+        print("welcome to the greet class")
+c=greet
+class calc:
+    def __init__ (self,a, b):
+        self.x=a
+        self.y=b
+    def add (self):
+        print(self.x + self.y)
+    def sub(self):
+        print(self .x - self.y)
+c =calc(10, 10)
+c.add()
+c.sub()
+print(c.y)
+print(c.x)
+'''
+class class1:
+    def __init__ (self):
+        print("im class construtor")
+class class2(class1):
+    def __init__(self):
+        print("im class2 constructor")
+           super() __init__()
+    def calc (self):
+           super() __init__()
+cs = clas2()
+cs = calc()
